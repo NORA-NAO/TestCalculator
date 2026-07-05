@@ -20,7 +20,7 @@
             <artifactId>calculator</artifactId>
             <version>1.0</version>
             <scope>system</scope>
-            <systemPath>/Users/yukinora/Downloads/calculator-1.0 (2).jar</systemPath>
+            <systemPath>{BaseUrl}/calculator-1.0 (2).jar</systemPath>
         </dependency>
         <dependency>
             <groupId>junit</groupId>
